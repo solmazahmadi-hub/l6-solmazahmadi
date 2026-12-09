@@ -24,9 +24,14 @@ def analyze_students(students):
     for student in students:
         if student[2]>average:
             upper.append(student[0])
+    maxnum=marks[0]        
+    for mark in marks:
+        if mark>maxnum:
+            maxnum=mark
+        
             
            
-    return(list1,mardod,marks,average,upper)
+    return(list1,mardod,maxnum,average,upper)
     
     
 
